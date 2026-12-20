@@ -15,3 +15,10 @@ Three things that were getting in the way.
 - **Playback hiccuped when the phone was doing something demanding** in the background — the output ran dry for a moment and the gap was audible
 - The buffers behind the DAC are twice as deep, and each transfer now carries about two milliseconds of audio at the frame interval the DAC actually runs, rather than a fixed packet count
 - A single write can be twice as large, so there are fewer of them, and the queue is deep enough to ride out a stall
+
+`Hexa_v4.2.1.apk` — 16853967 bytes
+
+```
+SHA-256  44c997c53ee61590087ce98113c829bbb4145e47f6a7877eab041f9f521d09d3
+```
+
