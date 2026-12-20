@@ -19,6 +19,6 @@ Three things that were getting in the way.
 `Hexa_v4.2.1.apk` — 16853967 bytes
 
 ```
-SHA-256  44c997c53ee61590087ce98113c829bbb4145e47f6a7877eab041f9f521d09d3
+SHA-256  965714129838122a55a9c0491180c3516b7569d4a046ca39ff99fb4cfe2ca80d
 ```
 
