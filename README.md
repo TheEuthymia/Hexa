@@ -48,17 +48,12 @@
   <tr>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/lyrics.png" width="240"><br><sub><b>Lyrics</b><br>the sung<br>line, lit</sub></td>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/playback-output.png" width="240"><br><sub><b>Output mode</b><br>five ways out</sub></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/playback-output-quality.png" width="240"><br><sub><b>Quality</b><br>re&shy;sampling<br>and dither</sub></td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/playback-output-format.png" width="240"><br><sub><b>Format</b><br>DSD, volume,<br>decoders</sub></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/dsp-eq-bands.png" width="240"><br><sub><b>Graphic EQ</b><br>10 to 31 bands</sub></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/dsp-parametric.png" width="240"><br><sub><b>Para&shy;metric EQ</b><br>filters and Q</sub></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><img src="docs/screenshots/dsp-parametric.png" width="240"><br><sub><b>Para&shy;metric EQ</b><br>filters and Q</sub></td>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/dsp-stereo.png" width="240"><br><sub><b>Stereo</b><br>balance, width,<br>space</sub></td>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/ui-customisation.png" width="240"><br><sub><b>UI &amp;</b><br><b>Custom&shy;isation</b><br>accent, font</sub></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/diagnostics.png" width="240"><br><sub><b>Diag&shy;nostics</b><br>what the device<br>allows</sub></td>
   </tr>
 </table>
 
