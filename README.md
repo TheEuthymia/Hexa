@@ -27,22 +27,17 @@
 <table width="100%">
   <tr>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/home.png" width="240"><br><sub><b>Home</b><br>made for you,<br>daily</sub></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/home-dark.png" width="240"><br><sub><b>Home,</b><br><b>further down</b><br>most played,<br>new arrivals</sub></td>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/now-playing.png" width="240"><br><sub><b>Now Playing</b><br>Direct,<br>44.1 kHz</sub></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/now-playing-life.png" width="240"><br><sub><b>Now Playing</b><br>the cover,<br>whole</sub></td>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/now-playing-dsd.png" width="240"><br><sub><b>Now Playing</b><br>DSD128<br>over USB</sub></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/library-albums.png" width="240"><br><sub><b>Library</b><br>albums,<br>by release</sub></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><img src="docs/screenshots/library-albums.png" width="240"><br><sub><b>Library</b><br>albums,<br>by release</sub></td>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/search.png" width="240"><br><sub><b>Search</b><br>matches<br>high&shy;lighted</sub></td>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/output-chain.png" width="240"><br><sub><b>Output chain</b><br>USB<br>Ex&shy;clusive</sub></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/output-chain-direct.png" width="240"><br><sub><b>Output chain</b><br>Direct path</sub></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><img src="docs/screenshots/output-chain-direct.png" width="240"><br><sub><b>Output chain</b><br>Direct path</sub></td>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/output-chain-mmap.png" width="240"><br><sub><b>Output chain</b><br>re&shy;sampled<br>and dithered</sub></td>
-    <td align="center" valign="top" width="33%"><img src="docs/screenshots/output-chain-downmix.png" width="240"><br><sub><b>Output chain</b><br>5.1 folded<br>to stereo</sub></td>
     <td align="center" valign="top" width="33%"><img src="docs/screenshots/audio-analysis.png" width="240"><br><sub><b>Audio analysis</b><br>DR, LUFS,<br>spectro&shy;gram</sub></td>
   </tr>
   <tr>
