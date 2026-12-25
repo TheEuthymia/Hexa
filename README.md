@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TheEuthymia/Hexa/releases/latest"><img src="docs/badge-release.svg" alt="Latest release: v4.3.0"></a>
+  <a href="https://github.com/TheEuthymia/Hexa/releases/latest"><img src="docs/badge-release.svg" alt="Latest release: v4.4.0"></a>
   <a href="https://github.com/TheEuthymia/Hexa/releases"><img src="https://img.shields.io/github/downloads/TheEuthymia/Hexa/total?style=for-the-badge&label=DOWNLOADS&labelColor=0B0B0F&color=00CFB8&logo=github&logoColor=00CFB8" alt="Downloads"></a>
   <a href="#install"><img src="https://img.shields.io/badge/ANDROID-8.0%2B-3DDC84?style=for-the-badge&labelColor=0B0B0F&logo=android&logoColor=3DDC84" alt="Android 8.0 or newer"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/LICENCE-LGPL--2.1-E5A50A?style=for-the-badge&labelColor=0B0B0F&logo=gnu&logoColor=E5A50A" alt="Licence: LGPL 2.1"></a>
@@ -227,11 +227,12 @@ expose a path the system mixer resamples anyway. Hexa does not hide that — the
 exactly what happened for the track you are playing, and Diagnostics lists what the phone's
 audio policy declares for each path.
 
-## 🆕 What changed in 4.3.0
+## 🆕 What changed in 4.4.0
 
-See [the changelog](docs/CHANGELOG-4.3.0.md) for this one — full-screen artwork that carries
-the cover's own colours down the screen, a redesigned fast scroller that glides by the pixel,
-selectable search results, and honest 24-bit output.
+See [the changelog](docs/CHANGELOG-4.4.0.md) for this one — a 14-day trial and a lifetime
+unlock, system audio streamed to your USB DAC, animated cover art, a first-run setup, an
+accent that follows the wallpaper, TTML lyrics, and a cover, CUE and lyric guide in
+[docs/EXTERNAL-FILES.md](docs/EXTERNAL-FILES.md).
 
 ## 📄 Licence
 
