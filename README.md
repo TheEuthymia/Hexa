@@ -17,6 +17,7 @@
   <a href="#install"><img src="https://img.shields.io/badge/ANDROID-8.0%2B-3DDC84?style=for-the-badge&labelColor=0B0B0F&logo=android&logoColor=3DDC84" alt="Android 8.0 or newer"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/LICENCE-LGPL--2.1-E5A50A?style=for-the-badge&labelColor=0B0B0F&logo=gnu&logoColor=E5A50A" alt="Licence: LGPL 2.1"></a>
   <a href="https://t.me/HexaPlayerSupport"><img src="https://img.shields.io/badge/TELEGRAM-0B0B0F?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"></a>
+  <a href="https://discord.gg/hgBCzYpm5"><img src="https://img.shields.io/badge/DISCORD-0B0B0F?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord"></a>
   <a href="https://www.reddit.com/r/HexaCommunity"><img src="https://img.shields.io/badge/REDDIT-0B0B0F?style=for-the-badge&logo=reddit&logoColor=FF4500" alt="r/HexaCommunity"></a>
 </p>
 
@@ -244,7 +245,8 @@ as shared libraries and shipped unmodified, which is what lets them be replaced.
 ## 💬 Feedback
 
 Bugs, requests and "this sounds wrong on my phone" are all welcome — quick questions in the
-[Telegram group](https://t.me/HexaPlayerSupport), longer ones on
+[Telegram group](https://t.me/HexaPlayerSupport) or on
+[Discord](https://discord.gg/hgBCzYpm5), longer ones on
 [r/HexaCommunity](https://www.reddit.com/r/HexaCommunity).
 
 When reporting a playback problem, the Diagnostics page is the most useful thing to include —
