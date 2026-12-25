@@ -166,7 +166,7 @@ to hunt for, nothing moving unless you moved it.
 - **Folders Android ignores.** Point Hexa at a folder and it indexes what the system scanner
   skipped; hide a folder without forgetting it
 - **Cue sheets.** A `.cue` beside its audio becomes real tracks, with the titles, performer,
-  genre and year the cue carries, and playback respects the boundaries it describes
+  genre and year the cue carries, and playback respects the boundaries it describes ([guide](docs/EXTERNAL-FILES.md))
 - **Velvet Blur**, a soft grained glass behind the dock and the mini player — off by default,
   because it costs performance
 - **Light and dark**, both designed rather than inverted
@@ -203,6 +203,13 @@ to hunt for, nothing moving unless you moved it.
   and the level in each band
 - **Still applied on Dolby tracks**, so their loudness stays level with everything else even
   when the effects are skipped
+
+## 🗂️ Covers, CUE sheets and lyrics from your own folders
+
+Hexa reads cover art, a `.cue` sheet and synced lyrics (`.ttml`, `.elrc`, `.lrc`) that sit
+beside your audio files — put them in the same folder, inside a folder you added to the
+library. Which file wins, what it may be called, the size limits and the priority orders are
+all in the [external files guide](docs/EXTERNAL-FILES.md).
 
 <a id="install"></a>
 
