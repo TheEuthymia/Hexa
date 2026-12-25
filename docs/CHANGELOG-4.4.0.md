@@ -1,5 +1,7 @@
 # 4.4.0
 
+**Clean install required.** This build is signed with a new key, so Android will not install it over an older Hexa — uninstall the previous version first.
+
 ## What's New
 - **14-day free trial, then a lifetime unlock**: Hexa now runs on a trial with everything enabled, and after it a one-time ₹119 unlock. Your code is the 12-digit UPI reference number from the payment — enter it under "Have a code?" and the device is bound to it.
 - **System-wide USB stream**: a new card in Playback & Output mirrors audio from other apps to a connected USB DAC in exclusive mode. The speaker stays muted while it runs, the DSP chain applies to the mirrored audio, and the hardware volume keys drive the DAC.
