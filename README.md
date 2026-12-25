@@ -219,6 +219,10 @@ all in the [external files guide](docs/EXTERNAL-FILES.md).
 2. Open it. Android will ask permission to install from this source; allow it.
 3. Play Protect may offer to scan the app, because it has not seen this one before.
    "Install without scanning" is fine.
+4. If Play Protect stops the install instead, it is flagging the permissions the
+   system-wide USB streamer and the volume panel ask for — audio capture, and drawing over
+   other apps. Nothing else in Hexa uses them. Turn app scanning off in the Play Store
+   (Play Protect → ⚙ → Scan apps with Play Protect), install, then turn it back on.
 
 Requires Android 8.0 or newer on a 64-bit device.
 
