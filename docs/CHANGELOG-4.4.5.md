@@ -5,7 +5,7 @@
 - **Per-device output profiles**: a DAC, a headset and the speaker each keep their own output mode, rate and bit depth, swapped in when the route changes.
 - **Disc numbers**: an album of several discs sorts by disc then track, splits into per-disc sections, and numbers each row from its own disc.
 - **Tablet and landscape**: screens scale with the window, a tablet landscape gets its own player arrangement, and in landscape the player hides the system bars and pads for the cutout on each side. The lyric panel scales its text to the height and width it is given.
-- **Animated covers**: hardware decode only — the CPU path and its setting are gone. The cover pauses with the track and resumes on play, holds the previous cover while the next one loads, and the neighbouring tracks in the queue are prepared ahead.
+- **Animated covers**: software decoding is dropped to keep the CPU on the audio — hardware decode only now, and the CPU setting is gone. The cover pauses with the track and resumes on play, holds the previous cover while the next one loads, and the neighbouring tracks in the queue are prepared ahead.
 - **Folders**: a folder tree built once and shared by the library, the covers and the lyrics, and a folder page that keeps its header while the list scrolls under it.
 
 ## Fixes & Improvements
